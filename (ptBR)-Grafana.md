@@ -31,7 +31,7 @@ O Grafana é amplamente utilizado em **monitoramento de sistemas** e **infraestr
 - **Sistemas de produção**: Identificar e prever falhas, monitorar a infraestrutura em tempo real e garantir alta disponibilidade de serviços.
 - **Análise de negócios**: Além de monitoramento técnico, o Grafana também pode ser usado para monitorar métricas de negócios, como KPIs (indicadores-chave de performance) e outras métricas financeiras ou de operações.
 
-#### Links
+### Links
 
 https://grafana.com
 
