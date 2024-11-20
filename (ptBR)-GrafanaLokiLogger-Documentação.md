@@ -8,7 +8,7 @@
       .&Label('app', ExtractFileName(Application.ExeName))
     .&End
     .Logs
-      .Lines(TGrafanaLokiLoggerLevel.Unknown)
+      .Lines(TGrafanaLokiLoggerLevel.Info)
         .Log('Texto livre')
         .Log('Chave', 'Valor')
         .Log(TJSONObject)
