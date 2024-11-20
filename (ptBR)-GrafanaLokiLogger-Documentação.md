@@ -1,3 +1,22 @@
+```delphi
+  TGrafanaLokiLogger.Build
+    .Settings
+      .Reset
+      .URL('http://localhost:3100')
+    .&End
+    .Labels
+      .&Label('app', ExtractFileName(Application.ExeName))
+    .&End
+    .Logs
+      .Lines(TGrafanaLokiLoggerLevel.Unknown)
+        .Log('Texto livre')
+        .Log('Chave', 'Valor')
+        .Log(TJSONObject)
+      .&End
+    .&End
+    .Push;
+```
+
 ## Settings
 
 Fornece uma interface de configuração da biblioteca, permitindo ajustar parâmetros essenciais, como URL, timeout, autenticação e outros. Essa funcionalidade oferece flexibilidade e praticidade para adaptar a biblioteca às necessidades de cada projeto.
