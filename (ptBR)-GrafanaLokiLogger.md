@@ -10,7 +10,7 @@ Ideal para projetos que demandam monitoramento centralizado e escalabilidade, a 
 Utilizando o [**Boss**](https://github.com/HashLoad/boss/releases/latest) (Dependency manager for Delphi) é possível instalar a biblioteca de forma automatizada.
 
 ```
-boss install https://github.com/antoniojmsjr/Base64Lib
+boss install https://github.com/antoniojmsjr/GrafanaLokiLogger
 ```
 
 ### Instalação Manual
