@@ -12,8 +12,8 @@
 GrafanaLokiLogger utiliza o conceito de [fluent interface](https://en.wikipedia.org/wiki/Fluent_interface), proporcionando aos desenvolvedores uma experiência intuitiva no uso da biblioteca. Projetada com foco na praticidade, a solução simplifica a integração com o [Loki](https://grafana.com/oss/loki/) e permite o envio de *logs* de forma estruturada e direta. 
 Ideal para projetos que demandam monitoramento centralizado e escalabilidade, a solução combina flexibilidade e eficiência, atendendo às necessidades de sistemas modernos.
 
-* [Grafana](https://github.com/antoniojmsjr/GrafanaLokiLogger/wiki/(ptBR)-Grafana)
-* [Loki](https://github.com/antoniojmsjr/GrafanaLokiLogger/wiki/(ptBR)-Loki)
+- [Grafana](https://github.com/antoniojmsjr/GrafanaLokiLogger/wiki/(ptBR)-Grafana)
+  - [Loki](https://github.com/antoniojmsjr/GrafanaLokiLogger/wiki/(ptBR)-Loki)
 
 </br>
 
