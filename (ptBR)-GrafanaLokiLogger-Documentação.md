@@ -22,4 +22,8 @@ Fornece uma interface de configuração da biblioteca, permitindo ajustar parâm
 </p>
 <br>
 
+| Parâmetro| Descrição | Obrigatório | Valor padrão |
+|---|---|---|---|
+| Clear | Limpa a lista de labels existentes, permitindo que novos labels sejam inseridos. | NÃO | -- |
+| Label| Funcionalidade essencial para a biblioteca, onde são definidos os valores dos labels, especificando o **nome** e o **valor** de cada um. Essa configuração permite a categorização e a organização eficiente dos logs, facilitando a filtragem e a consulta dentro do Grafana. | SIM | -- |
 
