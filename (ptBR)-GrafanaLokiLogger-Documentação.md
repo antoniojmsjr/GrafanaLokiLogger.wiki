@@ -29,3 +29,12 @@ Fornece uma interface de configuração da biblioteca, permitindo ajustar parâm
 
 > [!WARNING]\
 Existem restrições para a definição dos nomes dos labels, as quais devem ser seguidas para garantir a compatibilidade e o correto funcionamento no Loki e podem ser consultadas no link [Understand labels](https://grafana.com/docs/loki/latest/get-started/labels).
+
+## Logs
+
+É uma interface fundamental para a biblioteca, permitindo o envio de múltiplos registros de log em uma única requisição. Com essa funcionalidade, é possível agrupar e organizar diversos eventos de log de maneira eficiente, otimizando a comunicação com a API do Loki.
+
+| Parâmetro| Descrição | Obrigatório | Valor padrão |
+|---|---|---|---|
+| Clear | Limpa a lista de logs existentes, permitindo que novos logs sejam inseridos. | NÃO | -- |
+| Lines| Cria um registro de log passando o tipo TGrafanaLokiLoggerLevel. A partir desse ponto, os logs podem ser adicionados, permitindo o envio de múltiplos registros com diferentes níveis de severidade(como 'Info', 'Warning', 'Error', etc.) | SIM | -- |
