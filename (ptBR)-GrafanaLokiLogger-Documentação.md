@@ -1,6 +1,6 @@
 ## Settings
 
-Define as configurações da biblioteca, como URL, Timeout, Autenticação e etc.
+Fornece uma interface de configuração da biblioteca, permitindo ajustar parâmetros essenciais, como URL, timeout, autenticação e outros. Essa funcionalidade oferece flexibilidade e praticidade para adaptar a biblioteca às necessidades de cada projeto.
 
 | Parâmetro| Descrição | Obrigatório | Valor padrão |
 |---|---|---|---|
