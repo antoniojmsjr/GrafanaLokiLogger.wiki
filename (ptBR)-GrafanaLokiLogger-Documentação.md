@@ -47,3 +47,10 @@ Existem restrições para a definição dos nomes dos labels, as quais devem ser
 | Log(const Text: string) | Registra um log passando um texto qualquer. Esse método permite o envio de mensagens livres. | OPCIONAL |
 | Log(const Field: string; const Value: string) | Registra um log passando campos chave-valor. Esse método permite adicionar informações estruturadas ao registro de log, facilitando a filtragem e análise posterior com base nos campos definidos. | OPCIONAL |
 | Log(const JSONObject: TJSONObject) | Registra um log passando um objeto JSON. Esse método permite o envio de logs estruturados em formato JSON. | OPCIONAL |
+
+## Push
+
+Funcionalidade principal da biblioteca, responsável por enviar os logs para a API do Loki. Através desse procedimento, os registros de log são transmitidos de forma eficiente e organizadas.
+
+> [!WARNING]\
+O procedimento Push retorna uma exceção do tipo `EGrafanaLokiLogger` em caso de falha. Caso contrário, a requisição à API foi executada com sucesso.
