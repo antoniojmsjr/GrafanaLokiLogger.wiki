@@ -32,7 +32,7 @@ Existem restrições para a definição dos nomes dos labels, as quais devem ser
 
 ## Logs
 
-É uma interface fundamental para a biblioteca, permitindo o envio de múltiplos registros de log em uma única requisição. Com essa funcionalidade, é possível agrupar e organizar diversos eventos de log de maneira eficiente, otimizando a comunicação com a API do Loki.
+É uma interface fundamental para a biblioteca, permitindo o envio de múltiplos registros de log em uma única requisição. Com essa funcionalidade, é possível agrupar e organizar diversos eventos de log, otimizando a comunicação com a API do Loki.
 
 | Parâmetro| Descrição | Obrigatório | Valor padrão |
 |---|---|---|---|
