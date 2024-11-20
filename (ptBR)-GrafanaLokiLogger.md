@@ -74,3 +74,29 @@ begin
   end;
 end;
 ```
+
+```delphi
+Uses
+  GrafanaLokiLogger, GrafanaLokiLogger.Types;
+```
+
+```delphi
+  TGrafanaLokiLogger.Build
+    .Settings
+      .Reset
+      .URL('http://localhost:3100')
+    .&End
+    .Labels
+      .&Label('app', ExtractFileName(Application.ExeName))
+    .&End
+    .Logs
+      .Lines(TGrafanaLokiLoggerLevel.Unknown).Log('Log 1').&End
+      .Lines(TGrafanaLokiLoggerLevel.Critical).Log('Log 2').&End
+      .Lines(TGrafanaLokiLoggerLevel.Error).Log('Log 3').&End
+      .Lines(TGrafanaLokiLoggerLevel.Warning).Log('Log 4').&End
+      .Lines(TGrafanaLokiLoggerLevel.Info).Log('Log 5').&End
+      .Lines(TGrafanaLokiLoggerLevel.Debug).Log('Log 6').&End
+      .Lines(TGrafanaLokiLoggerLevel.Trace).Log('Log 7').&End
+    .&End
+    .Push;
+```
