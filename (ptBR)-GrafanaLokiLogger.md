@@ -20,3 +20,11 @@ Se você optar por instalar manualmente, basta adicionar as seguintes pastas ao 
 ```
 ..\GrafanaLokiLogger\Source
 ```
+
+## ⚡️ Uso da biblioteca
+
+Os exemplos estão disponíveis na pasta do projeto:
+
+```
+..\GrafanaLokiLogger\Samples
+```
