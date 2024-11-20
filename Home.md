@@ -14,6 +14,8 @@ Ideal para projetos que demandam monitoramento centralizado e escalabilidade, a 
 
 - [Grafana](https://github.com/antoniojmsjr/GrafanaLokiLogger/wiki/(ptBR)-Grafana)
   - [Loki](https://github.com/antoniojmsjr/GrafanaLokiLogger/wiki/(ptBR)-Loki)
+- [GrafanaLokiLogger](https://github.com/antoniojmsjr/GrafanaLokiLogger/wiki/(ptBR)-GrafanaLokiLogger)
+  - [Documentação](https://github.com/antoniojmsjr/GrafanaLokiLogger/wiki/(ptBR)-GrafanaLokiLogger-Documenta%C3%A7%C3%A3o)
 
 <br>
 
