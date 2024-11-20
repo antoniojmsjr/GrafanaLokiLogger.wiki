@@ -27,3 +27,14 @@ O projeto Loki foi iniciado no Grafana Labs em 2018 e anunciado na [KubeCon Sea
 - **Monitoramento de Infraestruturas de Containers**: Ideal para ambientes que usam **Docker** e **Kubernetes**, o Loki facilita o rastreamento de logs de containers e a correlação com eventos de desempenho e saúde.
 - **Diagnóstico e Resolução de Problemas**: Ao correlacionar logs e métricas, o Loki ajuda a identificar e resolver problemas rapidamente, oferecendo uma visão abrangente das operações do sistema.
 - **Análise de Incidentes**: Logs são essenciais para entender o que ocorreu durante incidentes, e o Loki, em conjunto com o Grafana, permite uma análise rápida e eficiente de incidentes complexos.
+
+### Links
+
+**Understand labels**
+https://grafana.com/docs/loki/latest/get-started/labels
+
+**Logs in Explore**
+https://grafana.com/docs/grafana/latest/explore/logs-integration
+
+**Começando com logging e Grafana Loki**
+https://grafana.com/pt-br/go/webinar/getting-started-with-logging-and-grafana-loki/?src=email&cnt=webinar-invite&camp=webinar-getting-started-with-logging-and-grafana-loki-latam-pt
