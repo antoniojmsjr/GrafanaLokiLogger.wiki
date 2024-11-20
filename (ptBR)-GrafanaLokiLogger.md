@@ -28,3 +28,49 @@ Os exemplos estão disponíveis na pasta do projeto:
 ```
 ..\GrafanaLokiLogger\Samples
 ```
+
+### Exemplos
+
+```delphi
+Uses
+  GrafanaLokiLogger, GrafanaLokiLogger.Types;
+```
+
+```delphi
+var
+  lLevel: TGrafanaLokiLoggerLevel;
+  lMessage: string;
+begin
+  lLevel := TGrafanaLokiLoggerLevel.Info;
+
+  try
+    TGrafanaLokiLogger.Build
+      .Settings
+        .Reset
+        .URL('http://localhost:3100')
+      .&End
+      .Labels
+        .&Label('app', ExtractFileName(Application.ExeName))
+        .&Label('id', 'B841653B-908D-42AF-A0B2-B7F40D1114B1')
+        .&Label('custom', 'Delphi')
+      .&End
+      .Logs
+        .Lines(lLevel)
+          .Log('field', 'value')
+          .Log('Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry''s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.')
+        .&End
+      .&End
+      .Push;
+  except
+    on E: Exception do
+    begin
+      if E is EGrafanaLokiLogger then
+        lMessage := Format('Level: %s - Error: %s - %s', [lLevel.AsString, EGrafanaLokiLogger(E).ToString, E.QualifiedClassName])
+      else
+        lMessage := Format('Level: %s - Error: %s - %s', [lLevel.AsString, E.Message, E.QualifiedClassName]);
+
+      Application.MessageBox(PWideChar(lMessage), 'A T E N Ç Ã O', MB_OK + MB_ICONERROR);
+    end;
+  end;
+end;
+```
