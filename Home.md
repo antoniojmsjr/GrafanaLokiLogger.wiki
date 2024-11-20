@@ -13,6 +13,7 @@ GrafanaLokiLogger utiliza o conceito de [fluent interface](https://en.wikipedia.
 Ideal para projetos que demandam monitoramento centralizado e escalabilidade, a solução combina flexibilidade e eficiência, atendendo às necessidades de sistemas modernos.
 
 * [Grafana](https://github.com/antoniojmsjr/GrafanaLokiLogger/wiki/(ptBR)-Grafana)
+* [Loki](https://github.com/antoniojmsjr/GrafanaLokiLogger/wiki/(ptBR)-Loki)
 
 </br>
 
