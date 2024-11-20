@@ -22,10 +22,10 @@ Fornece uma interface de configuração da biblioteca, permitindo ajustar parâm
 </p>
 <br>
 
-| Parâmetro| Descrição | Obrigatório | Valor padrão |
-|---|---|---|---|
-| Clear | Limpa a lista de labels existentes, permitindo que novos labels sejam inseridos. | NÃO | -- |
-| Label| Funcionalidade essencial para a biblioteca, onde são definidos os valores dos labels, especificando o **nome** e o **valor** de cada um. Essa configuração permite a categorização e a organização eficiente dos logs, facilitando a filtragem e a consulta dentro do Grafana. | SIM | -- |
+| Funcionalidade | Descrição | Obrigatório |
+|---|---|---|
+| Clear | Limpa a lista de labels existentes, permitindo que novos labels sejam inseridos. | NÃO |
+| Label| Funcionalidade essencial para a biblioteca, onde são definidos os valores dos labels, especificando o **nome** e o **valor** de cada um. Essa configuração permite a categorização e a organização eficiente dos logs, facilitando a filtragem e a consulta dentro do Grafana. | SIM |
 
 > [!WARNING]\
 Existem restrições para a definição dos nomes dos labels, as quais devem ser seguidas para garantir a compatibilidade e o correto funcionamento no Loki e podem ser consultadas no link [Understand labels](https://grafana.com/docs/loki/latest/get-started/labels).
@@ -34,7 +34,16 @@ Existem restrições para a definição dos nomes dos labels, as quais devem ser
 
 É uma interface fundamental para a biblioteca, permitindo o envio de múltiplos registros de log em uma única requisição. Com essa funcionalidade, é possível agrupar e organizar diversos eventos de log, otimizando a comunicação com a API do Loki.
 
-| Parâmetro| Descrição | Obrigatório | Valor padrão |
-|---|---|---|---|
-| Clear | Limpa a lista de logs existentes, permitindo que novos logs sejam inseridos. | NÃO | -- |
-| Lines| Cria um registro de log passando o tipo TGrafanaLokiLoggerLevel. A partir desse ponto, os logs podem ser adicionados, permitindo o envio de múltiplos registros com diferentes níveis de severidade(como 'Info', 'Warning', 'Error', etc.) | SIM | -- |
+| Funcionalidade | Descrição | Obrigatório |
+|---|---|---|
+| Clear | Limpa a lista de logs existentes, permitindo que novos logs sejam inseridos. | NÃO |
+| Lines| Cria um registro de log passando o tipo TGrafanaLokiLoggerLevel. A partir desse ponto, os logs podem ser adicionados, permitindo o envio de múltiplos registros com diferentes níveis de severidade(como 'Info', 'Warning', 'Error', etc.) | SIM |
+
+## Log
+É a interface responsável pela identificação do registro de log. Através dessa interface, é possível informar textos livres, campos chave-valor e até objetos JSON, proporcionando flexibilidade no envio de logs.
+
+| Funcionalidade | Descrição | Obrigatório |
+|---|---|---|
+| Log(const Text: string) | Registra um log passando um texto qualquer. Esse método permite o envio de mensagens livres. | OPCIONAL |
+| Log(const Field: string; const Value: string) | Registra um log passando campos chave-valor. Esse método permite adicionar informações estruturadas ao registro de log, facilitando a filtragem e análise posterior com base nos campos definidos. | OPCIONAL |
+| Log(const JSONObject: TJSONObject) | Registra um log passando um objeto JSON. Esse método permite o envio de logs estruturados em formato JSON. | OPCIONAL |
