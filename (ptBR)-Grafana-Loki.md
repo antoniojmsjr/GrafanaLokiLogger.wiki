@@ -1,7 +1,7 @@
 </br>
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/94f971f0-c131-4c82-9fe2-7cf737e0e874">
-    <img alt="Loki" height="200" width="400" src="https://github.com/user-attachments/assets/94f971f0-c131-4c82-9fe2-7cf737e0e874">
+  <a href="https://github.com/grafana/loki/blob/main/docs/sources/logo_and_name.png">
+    <img alt="Loki" height="200" width="400" src="https://github.com/grafana/loki/blob/main/docs/sources/logo_and_name.png">
   </a>
 </p>
 </br>
