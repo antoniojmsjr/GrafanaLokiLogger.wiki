@@ -21,3 +21,9 @@ The Loki project was initiated at Grafana Labs in 2018 and announced at [KubeCon
     - Loki is designed to seamlessly integrate with Grafana, allowing users to view both metrics and logs directly within Grafana dashboards. This integration simplifies problem diagnosis and incident investigation, providing a unified and more efficient view of data.  
 - **Use of Labels for Log Search and Organization**:  
     - Instead of indexing the full content of logs, Loki uses **labels** to classify and organize the data. These labels can include information like the service name, environment (production, testing), or the container that generated the log.
+
+### Applications
+
+- **Container Infrastructure Monitoring**: Ideal for environments using **Docker** and **Kubernetes**, Loki simplifies container log tracking and correlating them with performance and health events.  
+- **Detection and Troubleshooting**: By correlating logs and metrics, Loki helps identify and resolve issues quickly, providing a comprehensive view of system operations.  
+- **Incident Analysis**: Logs are essential for understanding what occurred during incidents, and Loki, combined with Grafana, enables quick and efficient analysis of complex incidents.
