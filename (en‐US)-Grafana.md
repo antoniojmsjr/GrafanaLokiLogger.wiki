@@ -17,3 +17,6 @@ It enables the creation of interactive and highly customizable dashboards that d
 - **Integration with Multiple Data Sources**:  
     - Grafana supports a wide range of **data sources**, including traditional databases like MySQL and PostgreSQL, as well as monitoring systems such as Prometheus, InfluxDB, Elasticsearch, Graphite, OpenTSDB, Loki, and many others.  
     - It allows combining data from various sources into a single dashboard, making it invaluable for gaining a holistic view of a distributed environment or multiple applications.
+- **Alert System**:  
+    - Grafana features an **alert system** that can be configured directly within dashboards. When metrics reach predefined thresholds, it sends notifications via email, Slack, Microsoft Teams, PagerDuty, and other platforms.  
+    - This enables proactive monitoring and early detection of issues before they impact end users.  
