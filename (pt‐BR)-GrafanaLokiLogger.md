@@ -65,9 +65,9 @@ begin
     on E: Exception do
     begin
       if E is EGrafanaLokiLogger then
-        lMessage := Format('Level: %s - Error: %s - %s', [lLevel.AsString, EGrafanaLokiLogger(E).ToString, E.QualifiedClassName])
+        lMessage := Format('Level: %s - Erro: %s - %s', [lLevel.AsString, EGrafanaLokiLogger(E).ToString, E.QualifiedClassName])
       else
-        lMessage := Format('Level: %s - Error: %s - %s', [lLevel.AsString, E.Message, E.QualifiedClassName]);
+        lMessage := Format('Level: %s - Erro: %s - %s', [lLevel.AsString, E.Message, E.QualifiedClassName]);
 
       Application.MessageBox(PWideChar(lMessage), 'A T E N Ç Ã O', MB_OK + MB_ICONERROR);
     end;
