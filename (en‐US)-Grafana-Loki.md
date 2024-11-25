@@ -7,3 +7,17 @@
 </br>
 
 **Loki** is a log aggregation system designed to store and query logs.
+
+Inspired by Prometheus, Loki is designed to be a lightweight and less complex alternative to other logging solutions, such as Elasticsearch. It is highly efficient in storing and indexing logs and **natively integrates with Grafana**, making it easier to create dashboards for visualizing logs and metrics.
+
+The Loki project was initiated at Grafana Labs in 2018 and announced at [[KubeCon Seattle](https://kccna18.sched.com/event/GrXC/on-the-oss-path-to-full-observability-with-grafana-david-kaltschmidt-grafana-labs)](https://kccna18.sched.com/event/GrXC/on-the-oss-path-to-full-observability-with-grafana-david-kaltschmidt-grafana-labs). Loki is released under the AGPLv3 license.
+
+### Key Features
+
+- **Log Collection and Storage**:  
+    - Unlike other logging solutions that index each log line, Loki adopts a lighter approach. It uses **labels** to categorize and filter logs, reducing the need to store large volumes of indexed data, resulting in a more **efficient** solution.  
+    - Logs can be collected from various sources, such as servers, containers, and Kubernetes clusters.  
+- **Integration with Grafana**:  
+    - Loki is designed to seamlessly integrate with Grafana, allowing users to view both metrics and logs directly within Grafana dashboards. This integration simplifies problem diagnosis and incident investigation, providing a unified and more efficient view of data.  
+- **Use of Labels for Log Search and Organization**:  
+    - Instead of indexing the full content of logs, Loki uses **labels** to classify and organize the data. These labels can include information like the service name, environment (production, testing), or the container that generated the log.
