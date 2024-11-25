@@ -2,11 +2,11 @@
 
 GrafanaLokiLogger uses the [fluent interface](https://en.wikipedia.org/wiki/Fluent_interface) concept to provide an intuitive and efficient experience for developers. Designed with a focus on practicality, the solution simplifies integration with [Loki](https://grafana.com/oss/loki/) and enables structured and straightforward *log* delivery. Ideal for projects requiring centralized monitoring and scalability, the solution combines flexibility and efficiency to meet the needs of modern systems.
 
-## ⚙️ Instalação
+## ⚙️ Installation
 
-### Instalação Automatizada
+### Automated Installation
 
-Utilizando o [**Boss**](https://github.com/HashLoad/boss/releases/latest) (Dependency manager for Delphi) é possível instalar a biblioteca de forma automatizada.
+Using **[Boss](https://github.com/HashLoad/boss/releases/latest)** (Dependency manager for Delphi), it is possible to install the library automatically.
 
 ```
 boss install https://github.com/antoniojmsjr/GrafanaLokiLogger
@@ -20,15 +20,14 @@ If you choose to install manually, simply add the following folders to your proj
 ..\GrafanaLokiLogger\Source
 ```
 
-## ⚡️ Uso da biblioteca
+## ⚡️ Usage
 
-Os exemplos estão disponíveis na pasta do projeto:
-
+The examples are available in the project folder:
 ```
 ..\GrafanaLokiLogger\Samples
 ```
 
-### Exemplos
+### Samples
 
 ```delphi
 Uses
@@ -64,11 +63,11 @@ begin
     on E: Exception do
     begin
       if E is EGrafanaLokiLogger then
-        lMessage := Format('Level: %s - Erro: %s - %s', [lLevel.AsString, EGrafanaLokiLogger(E).ToString, E.QualifiedClassName])
+        lMessage := Format('Level: %s - Error: %s - %s', [lLevel.AsString, EGrafanaLokiLogger(E).ToString, E.QualifiedClassName])
       else
-        lMessage := Format('Level: %s - Erro: %s - %s', [lLevel.AsString, E.Message, E.QualifiedClassName]);
+        lMessage := Format('Level: %s - Error: %s - %s', [lLevel.AsString, E.Message, E.QualifiedClassName]);
 
-      Application.MessageBox(PWideChar(lMessage), 'A T E N Ç Ã O', MB_OK + MB_ICONERROR);
+      Application.MessageBox(PWideChar(lMessage), 'W A R N I N G', MB_OK + MB_ICONERROR);
     end;
   end;
 end;
