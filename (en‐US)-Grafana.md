@@ -14,3 +14,7 @@ It enables the creation of interactive and highly customizable dashboards that d
 - **Data Visualization**:  
     - Grafana specializes in visualizing system metrics and data, allowing the creation of **graphs**, **tables**, **heatmaps**, **gauge charts**, and other display types.  
     - Dashboards are highly **customizable** and can be tailored to show exactly the data you want to monitor in a dynamic and interactive layout.
+
+- **Integration with Multiple Data Sources**:  
+    - Grafana supports a wide range of **data sources**, including traditional databases like MySQL and PostgreSQL, as well as monitoring systems such as Prometheus, InfluxDB, Elasticsearch, Graphite, OpenTSDB, Loki, and many others.  
+    - It allows combining data from various sources into a single dashboard, making it invaluable for gaining a holistic view of a distributed environment or multiple applications.
