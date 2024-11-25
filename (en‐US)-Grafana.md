@@ -10,3 +10,7 @@
 It enables the creation of interactive and highly customizable dashboards that display real-time metrics from various data sources, such as databases, monitoring tools (Prometheus, InfluxDB, Loki), making it an essential tool for IT teams, DevOps, software engineers, and operations.
 
 ### Key Features
+
+- **Data Visualization**:  
+    - Grafana specializes in visualizing system metrics and data, allowing the creation of **graphs**, **tables**, **heatmaps**, **gauge charts**, and other display types.  
+    - Dashboards are highly **customizable** and can be tailored to show exactly the data you want to monitor in a dynamic and interactive layout.
