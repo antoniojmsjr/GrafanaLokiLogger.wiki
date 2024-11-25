@@ -58,7 +58,7 @@ Fornece uma interface de configuração da biblioteca, permitindo ajustar parâm
 | Clear | Limpa a lista de logs existentes, permitindo que novos logs sejam inseridos. | NÃO |
 | Lines| Cria um registro de log passando o tipo `TGrafanaLokiLoggerLevel`. A partir desse ponto, os logs podem ser adicionados, permitindo o envio de múltiplos registros com diferentes níveis de severidade(como 'Info', 'Warning', 'Error', etc.) | SIM |
 
-## Log
+### Log
 É a interface responsável pela identificação do registro de log. Através dessa interface, é possível informar textos livres, campos chave-valor e até objetos JSON, proporcionando flexibilidade no envio de logs.
 
 | Funcionalidade | Descrição | Obrigatório |
