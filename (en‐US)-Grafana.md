@@ -29,4 +29,12 @@ Grafana is widely used in **system monitoring** and **IT infrastructure**, makin
 - **Application Monitoring**: Monitoring application performance, response times, latency, error rates, and more.  
 - **DevOps and CI/CD**: Analyzing the health and status of development and continuous delivery pipelines, quickly identifying bottlenecks or issues.  
 - **Production Systems**: Identifying and predicting failures, monitoring infrastructure in real-time, and ensuring high service availability.  
-- **Business Analysis**: Beyond technical monitoring, Grafana can also be used to track business metrics like KPIs (Key Performance Indicators) and other financial or operational metrics.  
+- **Business Analysis**: Beyond technical monitoring, Grafana can also be used to track business metrics like KPIs (Key Performance Indicators) and other financial or operational metrics.
+
+### Links
+
+https://grafana.com
+
+https://github.com/grafana
+
+https://youtu.be/WSW1urIXsfA?si=Meq_mbl-uFc4xa_o
