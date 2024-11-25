@@ -49,3 +49,12 @@ It is a fundamental interface for the library, as it allows the definition of me
 
 > [!WARNING]
 > There are restrictions for defining label names, which must be followed to ensure compatibility and proper functionality in Loki. These guidelines can be consulted at the link [Understand labels](https://grafana.com/docs/loki/latest/get-started/labels).
+
+## Logs
+
+It is a fundamental interface for the library, allowing the sending of multiple log entries in a single request. With this functionality, it is possible to group and organize various log events, optimizing communication with the Loki API.
+
+| Feature | Description | Required |
+|---|---|---|
+| Clear | Clears the existing list of logs, allowing new logs to be added. | NO |
+| Lines| Creates a log entry by passing the `TGrafanaLokiLoggerLevel` type. From this point, logs can be added, allowing multiple entries to be sent with different severity levels (such as 'Info', 'Warning', 'Error', etc.). | YES |
