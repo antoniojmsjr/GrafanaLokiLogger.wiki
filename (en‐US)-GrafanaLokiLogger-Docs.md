@@ -30,3 +30,22 @@ This functionality offers flexibility and ease of use, allowing the library to b
 | Proxy | Specifies the proxy details to be used for communication with the Loki API. This parameter is useful in environments where internet or network access is mediated by a proxy. | NO| EMPTY |
 | Compression | Defines whether the data will be compressed before being sent to the Loki API. This option helps reduce the size of requests, optimizing bandwidth usage. | NO | FALSE |
 | Authentication | Defines the authentication methods to be used for connecting to the Loki API. This parameter allows configuring different types of authentication, such as access tokens, API keys, or basic authentication. | NO | EMPTY |
+
+## Labels
+
+It is a fundamental interface for the library, as it allows the definition of metadata associated with the logs being sent. These labels are mandatory and essential for organizing, filtering, and querying logs efficiently within Grafana.
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/67555453-daae-40ee-ab90-d704e9641579">
+    <img alt="GrafanaLokiLogger" height="150" width="600" src="https://github.com/user-attachments/assets/67555453-daae-40ee-ab90-d704e9641579">
+  </a>
+</p>
+<br>
+
+| Feature | Description | Required |
+|---|---|---|
+| Clear | Clears the existing list of labels, allowing new labels to be added. | NO |
+| Label| An essential feature for the library, where the values of the labels are defined by specifying the **name** and **value** of each one. This configuration enables efficient categorization and organization of logs, facilitating filtering and querying within Grafana. | YES |
+
+> [!WARNING]
+> There are restrictions for defining label names, which must be followed to ensure compatibility and proper functionality in Loki. These guidelines can be consulted at the link [Understand labels](https://grafana.com/docs/loki/latest/get-started/labels).
