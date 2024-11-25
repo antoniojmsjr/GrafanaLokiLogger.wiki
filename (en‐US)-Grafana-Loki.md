@@ -10,7 +10,7 @@
 
 Inspired by Prometheus, Loki is designed to be a lightweight and less complex alternative to other logging solutions, such as Elasticsearch. It is highly efficient in storing and indexing logs and **natively integrates with Grafana**, making it easier to create dashboards for visualizing logs and metrics.
 
-The Loki project was initiated at Grafana Labs in 2018 and announced at [[KubeCon Seattle](https://kccna18.sched.com/event/GrXC/on-the-oss-path-to-full-observability-with-grafana-david-kaltschmidt-grafana-labs)](https://kccna18.sched.com/event/GrXC/on-the-oss-path-to-full-observability-with-grafana-david-kaltschmidt-grafana-labs). Loki is released under the AGPLv3 license.
+The Loki project was initiated at Grafana Labs in 2018 and announced at [KubeCon Seattle](https://kccna18.sched.com/event/GrXC/on-the-oss-path-to-full-observability-with-grafana-david-kaltschmidt-grafana-labs). Loki is released under the AGPLv3 license.
 
 ### Key Features
 
