@@ -19,4 +19,14 @@ It enables the creation of interactive and highly customizable dashboards that d
     - It allows combining data from various sources into a single dashboard, making it invaluable for gaining a holistic view of a distributed environment or multiple applications.
 - **Alert System**:  
     - Grafana features an **alert system** that can be configured directly within dashboards. When metrics reach predefined thresholds, it sends notifications via email, Slack, Microsoft Teams, PagerDuty, and other platforms.  
-    - This enables proactive monitoring and early detection of issues before they impact end users.  
+    - This enables proactive monitoring and early detection of issues before they impact end users.
+
+### Applications  
+
+Grafana is widely used in **system monitoring** and **IT infrastructure**, making it ideal for:  
+
+- **Server and Network Monitoring**: Tracking server performance, CPU usage, memory, network activity, and more.  
+- **Application Monitoring**: Monitoring application performance, response times, latency, error rates, and more.  
+- **DevOps and CI/CD**: Analyzing the health and status of development and continuous delivery pipelines, quickly identifying bottlenecks or issues.  
+- **Production Systems**: Identifying and predicting failures, monitoring infrastructure in real-time, and ensuring high service availability.  
+- **Business Analysis**: Beyond technical monitoring, Grafana can also be used to track business metrics like KPIs (Key Performance Indicators) and other financial or operational metrics.  
