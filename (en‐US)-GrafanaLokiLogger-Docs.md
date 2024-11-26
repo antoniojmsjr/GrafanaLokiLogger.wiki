@@ -67,3 +67,10 @@ It is the interface responsible for identifying the log entry. Through this inte
 | Log(const Text: string) | Logs a message by passing any text. This method allows sending free-form messages. | OPTIONAL |
 | Log(const Field: string; const Value: string) | Logs a message by passing key-value fields. This method allows adding structured information to the log entry, making it easier to filter and analyze later based on the defined fields. | OPTIONAL |
 | Log(const JSONObject: TJSONObject) | Logs a message by passing a JSON object. This method enables sending structured logs in JSON format. | OPTIONAL |
+
+## Push
+
+The core functionality of the library, responsible for sending logs to the Loki API. Through this process, log entries are transmitted efficiently and in an organized manner.
+
+> [!WARNING]
+> The `Push` procedure raises an exception of type `EGrafanaLokiLogger` in case of failure. Otherwise, the API request is executed successfully.
