@@ -32,7 +32,7 @@ Fornece uma interface de configuração da biblioteca, permitindo ajustar parâm
 
 ## Labels
 
-É uma interface fundamental para a biblioteca, pois permite a definição de metadados associados aos logs enviados. Esses rótulos são informações obrigatórias e essenciais para organizar, filtrar e consultar os logs de maneira eficiente dentro do Grafana.
+É uma interface fundamental para a biblioteca, pois permite a definição de metadados associados aos logs enviados. Esses rótulos são informações obrigatórias e essenciais para organizar, filtrar e consultar os logs dentro do Grafana.
 
 <p align="center">
   <a href="https://github.com/user-attachments/assets/67555453-daae-40ee-ab90-d704e9641579">
@@ -59,7 +59,7 @@ Fornece uma interface de configuração da biblioteca, permitindo ajustar parâm
 | Lines| Cria um registro de log passando o tipo `TGrafanaLokiLoggerLevel`. A partir desse ponto, os logs podem ser adicionados, permitindo o envio de múltiplos registros com diferentes níveis de severidade(como 'Info', 'Warning', 'Error', etc.) | SIM |
 
 ### Log
-É a interface responsável pela identificação do registro de log. Através dessa interface, é possível informar textos livres, campos chave-valor e até objetos JSON, proporcionando flexibilidade no envio de logs.
+É a interface responsável pela identificação do registro de log. Através dessa interface, é possível informar textos livres, campos chave-valor e até objetos JSON.
 
 | Funcionalidade | Descrição | Obrigatório |
 |---|---|---|
