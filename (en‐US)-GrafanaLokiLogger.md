@@ -27,7 +27,7 @@ The examples are available in the project folder:
 ..\GrafanaLokiLogger\Samples
 ```
 
-### Samples
+### Examples
 
 ```delphi
 Uses
