@@ -33,7 +33,7 @@ This functionality offers flexibility and ease of use, allowing the library to b
 
 ## Labels
 
-It is a fundamental interface for the library, as it allows the definition of metadata associated with the logs being sent. These labels are mandatory and essential for organizing, filtering, and querying logs efficiently within Grafana.
+It is a fundamental interface for the library, as it allows the definition of metadata associated with the logs sent. These labels are mandatory and essential for organizing, filtering, and querying logs within Grafana.
 
 <p align="center">
   <a href="https://github.com/user-attachments/assets/67555453-daae-40ee-ab90-d704e9641579">
@@ -58,3 +58,12 @@ It is a fundamental interface for the library, allowing the sending of multiple 
 |---|---|---|
 | Clear | Clears the existing list of logs, allowing new logs to be added. | NO |
 | Lines| Creates a log entry by passing the `TGrafanaLokiLoggerLevel` type. From this point, logs can be added, allowing multiple entries to be sent with different severity levels (such as 'Info', 'Warning', 'Error', etc.). | YES |
+
+### Log
+It is the interface responsible for identifying the log entry. Through this interface, it is possible to provide free text, key-value fields, and even JSON objects.
+
+| Feature | Description | Required |
+|---|---|---|
+| Log(const Text: string) | Logs a message by passing any text. This method allows sending free-form messages. | OPTIONAL |
+| Log(const Field: string; const Value: string) | Logs a message by passing key-value fields. This method allows adding structured information to the log entry, making it easier to filter and analyze later based on the defined fields. | OPTIONAL |
+| Log(const JSONObject: TJSONObject) | Logs a message by passing a JSON object. This method enables sending structured logs in JSON format. | OPTIONAL |
