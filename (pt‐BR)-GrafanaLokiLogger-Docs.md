@@ -69,7 +69,7 @@ Fornece uma interface de configuração da biblioteca, permitindo ajustar parâm
 
 ## Push
 
-Funcionalidade principal da biblioteca, responsável por enviar os logs para a API do Loki. Através desse procedimento, os registros de log são transmitidos de forma eficiente e organizadas.
+Função principal da biblioteca, responsável por enviar os logs para a API do Loki. Através desse procedimento, os registros de log são transmitidos de forma eficiente e organizadas.
 
 > [!WARNING]
 > O procedimento **Push** retorna uma exceção do tipo `EGrafanaLokiLogger` em caso de falha. Caso contrário, a requisição à API foi executada com sucesso.
