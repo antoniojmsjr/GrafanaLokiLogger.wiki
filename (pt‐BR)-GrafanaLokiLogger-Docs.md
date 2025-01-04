@@ -24,11 +24,11 @@ Fornece uma interface de configuração da biblioteca, permitindo ajustar parâm
 | Parâmetro| Descrição | Obrigatório | Valor padrão |
 |---|---|---|---|
 | Reset | Permite inicializar todos os parâmetros com seus valores padrão, restaurando os parâmetros para o estado original. | NÃO | -- |
-| URL | Define o endereço de acesso à API do Loki. Este parâmetro é essencial para estabelecer a comunicação com o serviço. | SIM | Vazio |
+| URL | Define o endereço de acesso à API do Loki. Este parâmetro é essencial para estabelecer a comunicação com o serviço. | SIM | VAZIO |
 | Timeout | Define quanto tempo a conexão deve esperar por uma resposta antes de assumir que a comunicação falhou e gerar uma exceção. Esse valor é definido em milissegundos. | NÃO | 15000 |
-| Proxy | Especifica os dados do proxy a serem utilizados na comunicação com a API do Loki. Este parâmetro é útil em ambientes onde o acesso à internet ou à rede é intermediado por um proxy. | NÃO | Vazio |
-| Compression | Define se os dados serão comprimidos antes de serem enviados para a API do Loki. Esta opção ajuda a reduzir o tamanho das requisições, otimizando o uso de banda. | NÃO | False |
-| Authentication | Define os métodos de autenticação a serem utilizados para se conectar à API do Loki. Este parâmetro permite configurar diferentes tipos de autenticação, como tokens de acesso, chaves API ou autenticação básica. | NÃO | Vazio |
+| Proxy | Especifica os dados do proxy a serem utilizados na comunicação com a API do Loki. Este parâmetro é útil em ambientes onde o acesso à internet ou à rede é intermediado por um proxy. | NÃO | VAZIO |
+| Compression | Define se os dados serão comprimidos antes de serem enviados para a API do Loki. Esta opção ajuda a reduzir o tamanho das requisições, otimizando o uso de banda. | NÃO | FALSE |
+| Authentication | Define os métodos de autenticação a serem utilizados para se conectar à API do Loki. Este parâmetro permite configurar diferentes tipos de autenticação, como tokens de acesso, chaves API ou autenticação básica. | NÃO | VAZIO |
 
 ## Labels
 
@@ -72,4 +72,16 @@ Fornece uma interface de configuração da biblioteca, permitindo ajustar parâm
 Funcionalidade principal da biblioteca, responsável por enviar os logs para a API do Loki. Através desse procedimento, os registros de log são transmitidos de forma eficiente e organizadas.
 
 > [!WARNING]
-> O procedimento Push retorna uma exceção do tipo `EGrafanaLokiLogger` em caso de falha. Caso contrário, a requisição à API foi executada com sucesso.
+> O procedimento **Push** retorna uma exceção do tipo `EGrafanaLokiLogger` em caso de falha. Caso contrário, a requisição à API foi executada com sucesso.
+
+## Buildinfo
+Função que retorna as informações sobre a versão e o estado de compilação da instância do Loki em execução. 
+
+* Versão do Loki: Identifica a versão específica do Loki que está em execução.
+* Dados de compilação: Informações sobre o momento da compilação, como o timestamp e as opções utilizadas para compilar.
+* Informações de commit: Detalhes sobre o commit no qual a build foi baseada, incluindo o hash do commit e, às vezes, a branch.
+
+> [!WARNING]
+> O procedimento **Buildinfo** retorna uma exceção do tipo `EGrafanaLokiLogger` em caso de falha. Caso contrário, retorna a interface `IGrafanaLokiLoggerBuildinfo` com as informações de versão e o estado de compilação da instância do Loki em execução.
+
+![image](https://github.com/user-attachments/assets/b1e6cc5a-1b08-4541-b94e-27aed2bd12b2)
