@@ -73,4 +73,16 @@ It is the interface responsible for identifying the log entry. Through this inte
 The core functionality of the library, responsible for sending logs to the Loki API. Through this process, log entries are transmitted efficiently and in an organized manner.
 
 > [!WARNING]
-> The `Push` procedure raises an exception of type `EGrafanaLokiLogger` in case of failure. Otherwise, the API request is executed successfully.
+> The **Push** procedure raises an exception of type `EGrafanaLokiLogger` in case of failure. Otherwise, the API request is executed successfully.
+
+## Buildinfo
+Function that returns information about the version and compilation state of the running Loki instance. 
+
+* Loki Version: Identifies the specific version of Loki that is running.
+* Build Data: Information about the build time, such as the timestamp and the options used during the build.
+* Commit Information: Details about the commit the build is based on, including the commit hash and sometimes the branch.
+
+> [!WARNING]
+> The **Buildinfo** procedure returns an exception of type `EGrafanaLokiLogger` on failure. Otherwise, it returns the `IGrafanaLokiLoggerBuildinfo` interface with the version information and build state of the running Loki instance.
+
+![image](https://github.com/user-attachments/assets/b1e6cc5a-1b08-4541-b94e-27aed2bd12b2)
